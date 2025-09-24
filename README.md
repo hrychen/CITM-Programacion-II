@@ -45,11 +45,10 @@ CITM-Programacion-II/
 - Algoritmos de ordenamiento y búsqueda
 - Patrones de diseño
 - Manejo de archivos
-- [Agregar otros temas específicos del curso]
 
 ## 🚀 Cómo Usar Este Repositorio
 
-1. Clona el repositorio: `git clone [URL-del-repositorio]`
+1. Clona el repositorio: `git clone git@github.com:hrychen/CITM-Programacion-II.git`
 2. Navega a la carpeta del proyecto o ejercicio de interés
 3. Compila y ejecuta según las instrucciones específicas de cada proyecto
 
